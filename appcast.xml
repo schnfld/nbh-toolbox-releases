@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Backstage</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 26 Jun 2026 17:15:58 +0200</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/schnfld/backstage-releases/releases/download/v0.1.0/Backstage-0.1.0.zip" length="3122700" type="application/octet-stream" sparkle:edSignature="gHDm22lSA2yejTmtx7qCCI+hfCVF+3XcO4rQqbcXkI+eIHCAmON6Z8U4AIYa4YdmMoCMGfgmukDfunsG7wzADg=="/>
+        </item>
+    </channel>
+</rss>
